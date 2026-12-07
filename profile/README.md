@@ -18,6 +18,7 @@ We build web, desktop, and mobile apps for developers, creators, and teams. Our 
 
 - [App catalog](https://octopuson.com/en/programs) for supported platforms and product details
 - [Downloads](https://octopuson.com/en/downloads) for installers and release builds
+- [Free browser tools](https://octopuson.com/en/tools) for formatting JSON, converting timestamps, and previewing cron schedules
 - [YouTube](https://www.youtube.com/@Octopusoncom) and [X](https://x.com/octopusoncom) for OctopusOn updates
 
 For a bug or feature request, use the Issues tab in the relevant repository.
